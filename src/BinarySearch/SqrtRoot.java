@@ -19,7 +19,7 @@ public class SqrtRoot {
         int high = n / 2;
         while (low <= high) {
             int mid = (low + high) / 2;
-            if (mid * mid <= n) {
+            if (mid * mid <= n) { 
                 low = mid + 1;
                 ans = mid;
             } else {
