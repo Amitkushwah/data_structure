@@ -19,14 +19,14 @@ public class LongestSubstringWithoutRepeatingChar {
         return maxLen;
     }
 
-    public static int longestSubstringOptimal(char[] s){
+    public static int longestSubstringOptimal(char[] s) {
         Map<Character, Integer> lastSeen = new HashMap<>();
         int left = 0;
         int maxLen = 0;
         int n = s.length;
-        for(int right = 0; right < n; right++){
+        for (int right = 0; right < n; right++) {
             char current = s[right];
-            if(lastSeen.containsKey(s[right]) && lastSeen.get(s[right]) >= left){
+            if (lastSeen.containsKey(s[right]) && lastSeen.get(s[right]) >= left) {
                 left = lastSeen.get(s[right]) + 1;
             }
             lastSeen.put(current, right);
